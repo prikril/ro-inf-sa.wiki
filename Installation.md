@@ -1,1 +1,0 @@
-Hier wird die Installation der Komponenten und das Aufsetzen des Webservers beschrieben
